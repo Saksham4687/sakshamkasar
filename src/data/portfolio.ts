@@ -31,7 +31,6 @@ export const ABOUT_PARAGRAPHS = [
   "He has hands-on experience in building and deploying full-stack web applications, AI-powered systems, RAG applications, and cloud infrastructure using AWS.",
   "During his software engineering internship at Rivexta Technologies LLP, he worked on scalable REST APIs, role-based authentication, responsive dashboards, AI-powered student query resolution, and cloud optimization.",
   "He has experience working with technologies including React, Node.js, Express, Python, JavaScript, AWS, Docker, and AI APIs.",
-  "He is also the Founder of Rivexta Technologies, where he is interested in building innovative digital products and intelligent software solutions.",
   "His goal is to build scalable software products and contribute to impactful technology projects.",
 ] as const;
 
@@ -42,9 +41,9 @@ export const ABOUT_HIGHLIGHTS = [
     detail: "AWS resource auditing & IAM hardening at Rivexta Technologies LLP",
   },
   {
-    label: "Entrepreneurship",
-    value: "Founder",
-    detail: "Rivexta Technologies — building intelligent software products",
+    label: "AI & GenAI",
+    value: "RAG & Gemini APIs",
+    detail: "Automated query resolution, log triage & PR code review",
   },
   {
     label: "Core Stack",

@@ -170,7 +170,7 @@ export function HeroSection() {
                         {PROFILE.name}
                       </p>
                       <p className="truncate text-[10px] text-violet-300 sm:text-[11px]">
-                        Founder · Rivexta Technologies
+                        {PROFILE.title}
                       </p>
                     </div>
                     <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/15 px-2 py-0.5 text-[10px] font-semibold text-emerald-300 sm:px-2.5">

@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   ),
   title: "Saksham Kasar | Full-Stack & Cloud Software Engineer",
   description:
-    "Portfolio of Saksham Kasar — Full-Stack & Cloud Software Engineer, AI & Data Science undergraduate, and Founder of Rivexta Technologies. Building scalable web applications, RAG/AI systems, and AWS cloud infrastructure.",
+    "Portfolio of Saksham Kasar — Full-Stack & Cloud Software Engineer and AI & Data Science undergraduate. Building scalable web applications, RAG/AI systems, and AWS cloud infrastructure.",
   keywords: [
     "Saksham Kasar",
     "Full-Stack Software Engineer",
@@ -38,7 +38,6 @@ export const metadata: Metadata = {
     "Full-Stack Developer",
     "AWS",
     "Next.js",
-    "Rivexta Technologies",
     "Pune Software Engineer",
   ],
   authors: [{ name: PROFILE.name, url: PROFILE.linkedin }],
@@ -63,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Saksham Kasar | Full-Stack & Cloud Software Engineer",
     description:
-      "Full-Stack & Cloud Software Engineer, AI & Data Science undergraduate, and Founder of Rivexta Technologies.",
+      "Full-Stack & Cloud Software Engineer and AI & Data Science undergraduate building scalable web, AI, and cloud products.",
     images: ["/assets/saksham-kasar.jpg"],
   },
   robots: {
